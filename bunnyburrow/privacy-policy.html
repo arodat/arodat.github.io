@@ -26,12 +26,13 @@ included. A little rabbit runs and jumps through short levels collecting carrots
 a cosy burrow where it can be petted, dressed up, washed and watched as it grows. The game works
 offline and does not require an account. It is free to play.</p>
 <ul>
-  <li><strong>One kind of ad, always optional:</strong> in the bathroom, a rabbit without enough
-  carrots for a wash can get one by choosing to watch a rewarded ad. Ads never appear on their own:
-  there are no banner ads and no full-screen ads between levels. The whole game can be played
-  without ever watching an ad.</li>
+  <li><strong>Ads only when the player chooses one:</strong> two optional rewarded ads — on the card
+  of a level won, to double that level's carrots, and in the bathroom, to get a wash for a rabbit
+  without enough carrots. Ads never appear on their own: there are no banner ads and no full-screen
+  ads between levels. The whole game can be played without ever watching an ad.</li>
   <li><strong>Bunny Burrow Pro</strong> is an optional one-time in-app purchase (no subscription):
-  washing is always free and no ad is ever offered. It does not change how the game plays.</li>
+  every level's carrots are doubled automatically, washing is always free, and no ad is ever
+  offered. It does not change how the game plays.</li>
   <li>There is no chat, no sharing with other players, and no links to websites or other apps
   inside the game.</li>
 </ul>
@@ -44,7 +45,9 @@ them. We have no user database and no analytics or crash-reporting service of ou
 is nothing for us to look up, export or delete on request.</p>
 
 <h2>Advertising (Google AdMob)</h2>
-<p>The optional rewarded ad is served by Google AdMob. Because children play the game,
+<p>The optional rewarded ads are served by Google AdMob. The ad software is started only when a
+player chooses to watch an ad — a player who never does so never contacts Google's ad servers.
+Because children play the game,
 <strong>every ad request is treated as coming from a child</strong>, for every player:</p>
 <ul>
   <li>Requests are marked for child-directed treatment (COPPA) and as coming from a user under
@@ -55,7 +58,7 @@ is nothing for us to look up, export or delete on request.</p>
   <li>The game does not use the Android advertising ID: the permission to read it is removed
   from the app.</li>
 </ul>
-<p>To show such an ad, limit how often it appears, measure it and prevent fraud, Google may
+<p>When an ad is requested, to show it, limit how often it appears, measure it and prevent fraud, Google may
 process limited technical information, such as approximate location derived from the IP
 address, basic device information and the ad interaction (whether the ad was shown, watched to
 the end or tapped). This goes directly to Google; we do not receive it. Google describes its
@@ -79,13 +82,13 @@ account.</p>
 
 <h2>Network</h2>
 <p>The game itself makes no network requests and has no server of its own. The ad software
-connects to Google (only to load the optional ad), and the purchase software connects to Google
-Play and RevenueCat (to show the price, buy and restore the purchase). Without a connection the
-game works normally; only the ad and the purchase are unavailable.</p>
+connects to Google only when a player chooses to watch an ad, and the purchase software connects
+to Google Play and RevenueCat (to show the price, buy and restore the purchase). Without a
+connection the game works normally; only ads and the purchase are unavailable.</p>
 
 <h2>Permissions</h2>
 <p>The game uses vibration for short touch feedback (it can be turned off in Settings), plays
-sounds and music, uses the internet for the ad and the purchase described above, and uses
+sounds and music, uses the internet for the ads and the purchase described above, and uses
 Google Play's billing service for the purchase. It does not use the advertising ID, and it does
 not access the camera, microphone, location, contacts, photos or files.</p>
 
@@ -118,13 +121,13 @@ Küçük bir tavşan kısa bölümlerde koşup zıplayarak havuç toplar; sevili
 yıkandığı ve büyüdüğü sıcak bir yuvada yaşar. Oyun çevrimdışı çalışır, hesap gerektirmez ve
 ücretsizdir.</p>
 <ul>
-  <li><strong>Tek tür reklam, her zaman isteğe bağlı:</strong> banyoda, yıkamaya havucu yetmeyen
-  tavşan, oyuncu isterse ödüllü bir reklam izleyerek bir yıkama kazanabilir. Reklamlar kendiliğinden
-  çıkmaz: banner reklam ve bölümler arası tam ekran reklam yoktur. Oyunun tamamı hiç reklam
-  izlemeden oynanabilir.</li>
+  <li><strong>Reklam yalnızca oyuncu isterse:</strong> iki isteğe bağlı ödüllü reklam vardır —
+  kazanılan bölümün kartında o bölümün havuçlarını ikiye katlamak için, banyoda ise yıkamaya havucu
+  yetmeyen tavşana bir yıkama kazanmak için. Reklamlar kendiliğinden çıkmaz: banner reklam ve
+  bölümler arası tam ekran reklam yoktur. Oyunun tamamı hiç reklam izlemeden oynanabilir.</li>
   <li><strong>Tavşan Yuvası Pro</strong> isteğe bağlı, tek seferlik bir uygulama içi satın almadır
-  (abonelik değildir): yıkama her zaman bedavadır ve hiç reklam sunulmaz. Oyunun oynanışını
-  değiştirmez.</li>
+  (abonelik değildir): her bölümün havuçları kendiliğinden ikiye katlanır, yıkama her zaman
+  bedavadır ve hiç reklam sunulmaz. Oyunun oynanışını değiştirmez.</li>
   <li>Oyunda sohbet, başka oyuncularla paylaşım ve web sitelerine ya da başka uygulamalara
   bağlantı yoktur.</li>
 </ul>
@@ -137,7 +140,9 @@ siler. Kendimize ait kullanıcı veritabanımız, analitik ya da çökme raporla
 talep üzerine aranacak, dışa aktarılacak ya da silinecek bir veri bulunmaz.</p>
 
 <h2>Reklamlar (Google AdMob)</h2>
-<p>İsteğe bağlı ödüllü reklamı Google AdMob sunar. Oyunu çocuklar da oynadığı için
+<p>İsteğe bağlı ödüllü reklamları Google AdMob sunar. Reklam yazılımı yalnızca oyuncu bir reklam
+izlemeyi seçtiğinde başlatılır — hiç reklam izlemeyen oyuncu Google'ın reklam sunucularına hiç
+bağlanmaz. Oyunu çocuklar da oynadığı için
 <strong>her reklam isteği, her oyuncu için, bir çocuktan geliyormuş gibi işlenir</strong>:</p>
 <ul>
   <li>İstekler çocuğa yönelik işlem (COPPA) ve onay yaşının altındaki kullanıcı (GDPR) olarak
@@ -147,7 +152,7 @@ talep üzerine aranacak, dışa aktarılacak ya da silinecek bir veri bulunmaz.<
   <li>Reklam içeriği en aile dostu dereceyle (G, genel izleyici) sınırlıdır.</li>
   <li>Oyun Android reklam kimliğini kullanmaz: onu okuma izni uygulamadan kaldırılmıştır.</li>
 </ul>
-<p>Böyle bir reklamı göstermek, ne sıklıkla çıktığını sınırlamak, ölçmek ve dolandırıcılığı
+<p>Bir reklam istendiğinde onu göstermek, ne sıklıkla çıktığını sınırlamak, ölçmek ve dolandırıcılığı
 önlemek için Google; IP adresinden çıkarılan yaklaşık konum, temel cihaz bilgileri ve reklam
 etkileşimi (reklamın gösterilip gösterilmediği, sonuna kadar izlenip izlenmediği ya da dokunulup
 dokunulmadığı) gibi sınırlı teknik bilgileri işleyebilir. Bu bilgiler doğrudan Google'a gider;
@@ -174,13 +179,13 @@ almaları Google Play'e yeniden sorar.</p>
 
 <h2>Ağ</h2>
 <p>Oyunun kendisi ağ isteği yapmaz ve kendine ait bir sunucusu yoktur. Reklam yazılımı
-Google'a bağlanır (yalnızca isteğe bağlı reklamı yüklemek için), satın alma yazılımı ise Google
+yalnızca oyuncu bir reklam izlemeyi seçtiğinde Google'a bağlanır, satın alma yazılımı ise Google
 Play'e ve RevenueCat'e bağlanır (fiyatı göstermek, satın almak ve geri yüklemek için). Bağlantı
 yoksa oyun normal çalışır; yalnızca reklam ve satın alma kullanılamaz.</p>
 
 <h2>İzinler</h2>
 <p>Oyun kısa dokunma geri bildirimi için titreşim kullanır (Ayarlar'dan kapatılabilir), ses ve
-müzik çalar, yukarıda anlatılan reklam ve satın alma için interneti, satın alma için Google Play
+müzik çalar, yukarıda anlatılan reklamlar ve satın alma için interneti, satın alma için Google Play
 faturalandırma hizmetini kullanır. Reklam kimliğini kullanmaz; kameraya, mikrofona, konuma,
 kişilere, fotoğraflara veya dosyalara erişmez.</p>
 
