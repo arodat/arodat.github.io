@@ -18,7 +18,7 @@
 <body>
 
 <h1>Privacy Policy — Bunny Burrow: Hop &amp; Care</h1>
-<p class="updated">Last updated: 21 November 2026 &middot; Application ID: com.biayko.bunnyburrow
+<p class="updated">Last updated: 9 December 2026 &middot; Application ID: com.biayko.bunnyburrow
 &middot; <a href="#tr">Türkçe</a></p>
 
 <h2>Overview</h2>
@@ -35,7 +35,7 @@ offline and does not require an account. It is free to play.</p>
   every level's carrots are doubled automatically, washing is always free, and no ad is ever
   offered. It does not change how the game plays.</li>
   <li>There is no chat, no sharing with other players, and no links to websites or other apps
-  inside the game.</li>
+  inside the game — except the game's own Google Play page, offered when a newer version is out.</li>
 </ul>
 
 <h2>Data we collect</h2>
@@ -82,14 +82,18 @@ Policy</a>. "Restore purchases" asks Google Play again for purchases made with t
 account.</p>
 
 <h2>Network</h2>
-<p>The game itself makes no network requests and has no server of its own. The ad software
+<p>The game itself has no server of its own and makes one network request: at start-up it
+reads a small public file, <code>https://arodat.github.io/bunnyburrow/appVersion.json</code>, to see whether a newer version of the game is
+out, and if so suggests updating it from Google Play. Nothing about the player or the device is
+sent with it; like any web request it carries the IP address, which GitHub Pages (the host of the
+file) sees. Without a connection the check is simply skipped. The ad software
 connects to Google only when a player chooses to watch an ad, and the purchase software connects
 to Google Play and RevenueCat (to show the price, buy and restore the purchase). Without a
 connection the game works normally; only ads and the purchase are unavailable.</p>
 
 <h2>Permissions</h2>
 <p>The game uses vibration for short touch feedback (it can be turned off in Settings), plays
-sounds and music, uses the internet for the ads and the purchase described above, and uses
+sounds and music, uses the internet for the version check, the ads and the purchase described above, and uses
 Google Play's billing service for the purchase. It does not use the advertising ID, and it does
 not access the camera, microphone, location, contacts, photos or files.</p>
 
@@ -114,7 +118,7 @@ revision.</p>
 <hr>
 
 <h1 id="tr">Gizlilik Politikası — Tavşan Yuvası: Zıpla ve Bak</h1>
-<p class="updated">Son güncelleme: 21 Kasım 2026 &middot; Uygulama kimliği: com.biayko.bunnyburrow</p>
+<p class="updated">Son güncelleme: 9 Aralık 2026 &middot; Uygulama kimliği: com.biayko.bunnyburrow</p>
 
 <h2>Genel bakış</h2>
 <p>Tavşan Yuvası: Zıpla ve Bak ("oyun"; İngilizce adı Bunny Burrow: Hop &amp; Care), çocuklar dahil herkes için bir oyundur.
@@ -130,7 +134,7 @@ yıkandığı ve büyüdüğü sıcak bir yuvada yaşar. Oyun çevrimdışı ça
   (abonelik değildir): her bölümün havuçları kendiliğinden ikiye katlanır, yıkama her zaman
   bedavadır ve hiç reklam sunulmaz. Oyunun oynanışını değiştirmez.</li>
   <li>Oyunda sohbet, başka oyuncularla paylaşım ve web sitelerine ya da başka uygulamalara
-  bağlantı yoktur.</li>
+  bağlantı yoktur; tek istisna, yeni sürüm çıktığında önerilen oyunun kendi Google Play sayfasıdır.</li>
 </ul>
 
 <h2>Topladığımız veriler</h2>
@@ -179,14 +183,18 @@ Gizlilik Politikası</a>. "Satın almaları geri yükle", aynı Google hesabıyl
 almaları Google Play'e yeniden sorar.</p>
 
 <h2>Ağ</h2>
-<p>Oyunun kendisi ağ isteği yapmaz ve kendine ait bir sunucusu yoktur. Reklam yazılımı
+<p>Oyunun kendine ait bir sunucusu yoktur ve tek bir ağ isteği yapar: açılışta, oyunun yeni bir
+sürümü çıkmış mı diye herkese açık küçük bir dosyayı (<code>https://arodat.github.io/bunnyburrow/appVersion.json</code>) okur; çıkmışsa
+Google Play'den güncellemeyi önerir. Bu istekle oyuncu ya da cihaz hakkında hiçbir bilgi gönderilmez;
+her web isteği gibi IP adresini taşır ve bunu dosyayı barındıran GitHub Pages görür. Bağlantı yoksa
+kontrol yapılmaz. Reklam yazılımı
 yalnızca oyuncu bir reklam izlemeyi seçtiğinde Google'a bağlanır, satın alma yazılımı ise Google
 Play'e ve RevenueCat'e bağlanır (fiyatı göstermek, satın almak ve geri yüklemek için). Bağlantı
 yoksa oyun normal çalışır; yalnızca reklam ve satın alma kullanılamaz.</p>
 
 <h2>İzinler</h2>
 <p>Oyun kısa dokunma geri bildirimi için titreşim kullanır (Ayarlar'dan kapatılabilir), ses ve
-müzik çalar, yukarıda anlatılan reklamlar ve satın alma için interneti, satın alma için Google Play
+müzik çalar, yukarıda anlatılan sürüm kontrolü, reklamlar ve satın alma için interneti, satın alma için Google Play
 faturalandırma hizmetini kullanır. Reklam kimliğini kullanmaz; kameraya, mikrofona, konuma,
 kişilere, fotoğraflara veya dosyalara erişmez.</p>
 

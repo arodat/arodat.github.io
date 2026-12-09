@@ -18,7 +18,7 @@
 <body>
 
 <h1>Privacy Policy — Çay Hop</h1>
-<p class="updated">Last updated: 11 November 2026 &middot; Application ID: com.biayko.cayhop
+<p class="updated">Last updated: 9 December 2026 &middot; Application ID: com.biayko.cayhop
 &middot; <a href="#tr">Türkçe</a></p>
 
 <h2>Overview</h2>
@@ -80,14 +80,18 @@ none). See <a href="https://www.revenuecat.com/privacy">RevenueCat's Privacy Pol
 account.</p>
 
 <h2>Network</h2>
-<p>The game itself makes no network requests and has no server of its own. The ad software
+<p>The game itself has no server of its own and makes one network request: at start-up it
+reads a small public file, <code>https://arodat.github.io/cayhop/appVersion.json</code>, to see whether a newer version of the game is
+out, and if so suggests updating it from Google Play. Nothing about the player or the device is
+sent with it; like any web request it carries the IP address, which GitHub Pages (the host of the
+file) sees. Without a connection the check is simply skipped. The ad software
 connects to Google (for the consent form and to load ads), and the purchase software connects
 to Google Play and RevenueCat (to show the price, buy and restore Pro). Without a connection
 the game works normally; only ads and purchases are unavailable.</p>
 
 <h2>Permissions</h2>
 <p>The game uses vibration for short touch feedback (you can turn it off in Settings), plays
-sounds and music, uses the internet and the advertising ID for the ads described above, and
+sounds and music, uses the internet for the version check described above, the internet and the advertising ID for the ads, and
 uses Google Play's billing service for the purchase. It does not access your camera,
 microphone, location, contacts, photos or files.</p>
 
@@ -109,7 +113,7 @@ revision.</p>
 <hr>
 
 <h1 id="tr">Gizlilik Politikası — Çay Hop</h1>
-<p class="updated">Son güncelleme: 11 Kasım 2026 &middot; Uygulama kimliği: com.biayko.cayhop</p>
+<p class="updated">Son güncelleme: 9 Aralık 2026 &middot; Uygulama kimliği: com.biayko.cayhop</p>
 
 <h2>Genel bakış</h2>
 <p>Çay Hop ("oyun"), ince belli bir çay bardağının sallanan çay tepsileri arasında zıpladığı,
@@ -176,14 +180,18 @@ adınızla ya da bizdeki bir hesapla ilişkilendirilmez (hesap sistemimiz yoktur
 sorar.</p>
 
 <h2>Ağ</h2>
-<p>Oyunun kendisi ağ isteği yapmaz ve kendine ait bir sunucusu yoktur. Reklam yazılımı
+<p>Oyunun kendine ait bir sunucusu yoktur ve tek bir ağ isteği yapar: açılışta, oyunun yeni bir
+sürümü çıkmış mı diye herkese açık küçük bir dosyayı (<code>https://arodat.github.io/cayhop/appVersion.json</code>) okur; çıkmışsa
+Google Play'den güncellemeyi önerir. Bu istekle oyuncu ya da cihaz hakkında hiçbir bilgi gönderilmez;
+her web isteği gibi IP adresini taşır ve bunu dosyayı barındıran GitHub Pages görür. Bağlantı yoksa
+kontrol yapılmaz. Reklam yazılımı
 Google'a bağlanır (onay formu ve reklam yüklemek için), satın alma yazılımı ise Google Play'e
 ve RevenueCat'e bağlanır (Pro'nun fiyatını göstermek, satın almak ve geri yüklemek için).
 Bağlantı yoksa oyun normal çalışır; yalnızca reklam ve satın alma kullanılamaz.</p>
 
 <h2>İzinler</h2>
 <p>Oyun kısa dokunma geri bildirimi için titreşim kullanır (Ayarlar'dan kapatılabilir), ses ve
-müzik çalar, yukarıda anlatılan reklamlar için internet ile reklam kimliğini, satın alma için
+müzik çalar, yukarıda anlatılan sürüm kontrolü için interneti, reklamlar için internet ile reklam kimliğini, satın alma için
 Google Play faturalandırma hizmetini kullanır. Kameranıza, mikrofonunuza, konumunuza,
 kişilerinize, fotoğraflarınıza veya dosyalarınıza erişmez.</p>
 
