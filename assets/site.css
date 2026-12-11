@@ -140,6 +140,9 @@ section { padding: 40px 0; }
 .policy-list .name { flex: 1; font-weight: 500; color: var(--ink); }
 .policy-list .status { font-size: 0.8rem; color: var(--muted); white-space: nowrap; }
 .policy-list .status.live { color: #15803d; font-weight: 600; }
+.policy-list .stores { display: flex; gap: 14px; }
+.policy-list a.status.live { text-decoration: none; }
+.policy-list a.status.live:hover { text-decoration: underline; }
 
 /* ---------- App detail page ---------- */
 .app-hero { display: flex; align-items: center; gap: 24px; padding: 56px 0 24px; }
